@@ -1,0 +1,95 @@
+{
+  "cell_id": "NS-TC-000001",
+  "master_board": "NS-TC-000001",
+  "mode": "ONE_DIGITAL_TIME_CELL",
+  "system_name": "UMBILICAL_NEXUS_CONTROL_PLANE",
+  "engine": "PULSAR",
+  "storage": "APPEND-ONLY",
+  "history": "KEEP-ORIGINAL",
+  "update": "ADD-WITHOUT-ERASE",
+  "timezone": {
+    "source": "Asia/Bangkok",
+    "target": "UTC",
+    "database": "IANA"
+  },
+  "integrity": {
+    "no_duplicate_cell": true,
+    "no_fake_hash": true,
+    "sha256": "REAL_BYTES_ONLY"
+  },
+  "simulation": true,
+  "physical_claim": false,
+  "modules": [
+    "TIME_CONTROL_PLANE",
+    "APPEND_ONLY_LEDGER",
+    "GITHUB_CONTROL_PLANE",
+    "GITHUB_ACTIONS",
+    "DEVELOOP",
+    "RUNZUMI",
+    "AI_STATISTICS",
+    "SHOP",
+    "EMAIL_FILE_MANIFEST",
+    "MOBILE_APP_CONTROL",
+    "RESEARCH_SYNTHESIS",
+    "CONNECTED_SERVICES",
+    "GOOGLE_CALENDAR_ADAPTER",
+    "DATA_ANALYTICS",
+    "CANVA",
+    "PRODUCT_DESIGN"
+  ],
+  "policies": {
+    "source_attribution_required": true,
+    "authorized_data_only": true,
+    "no_secret_disclosure": true,
+    "auto_merge": false,
+    "auto_deploy": false,
+    "auto_write": false,
+    "human_review_required": true,
+    "auto_purchase": false,
+    "auto_send_email": false,
+    "health_data_export": false
+  },
+  "github": {
+    "draft_pull_request_only": true,
+    "direct_action_sha_pin_audit": true,
+    "transitive_dependency_audit": "REQUIRED",
+    "workflow_permission_review": "REQUIRED"
+  },
+  "temporal_record": {
+    "source_timestamp": "RFC3339_OR_NULL",
+    "observation_timestamp": "RFC3339_REQUIRED",
+    "source_url": "REQUIRED",
+    "sha256": "ONLY_AFTER_REAL_BYTES_RETRIEVED"
+  },
+  "google_calendar": {
+    "api": "GOOGLE_CALENDAR_API_V3",
+    "access": "READ_ONLY",
+    "oauth2": true,
+    "http_410": "FULL_RESYNC",
+    "event_export": false
+  },
+  "email": {
+    "body_export": false,
+    "send": false,
+    "delete": false,
+    "attachment_download": false
+  },
+  "services": {
+    "gmail": "AUTHORIZATION_REQUIRED",
+    "outlook": "AUTHORIZATION_REQUIRED",
+    "canva": "AUTHORIZATION_REQUIRED",
+    "runzumi": "WORKSPACE_CONSENT_REQUIRED",
+    "develoop": "SCOPE_REVIEW_REQUIRED"
+  },
+  "security": {
+    "tokens_in_manifest": false,
+    "secrets_in_repository": false,
+    "least_privilege": true
+  },
+  "status": "PROPOSED_FOR_HUMAN_REVIEW",
+  "notes": [
+    "Add new file only; never overwrite.",
+    "Draft PR only; no merge or deployment.",
+    "Manifest declaration does not prove connector activation."
+  ]
+}
