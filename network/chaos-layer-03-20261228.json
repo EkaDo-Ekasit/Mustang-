@@ -1,0 +1,112 @@
+{
+  "schema": "nebula.repository-chaos-layer.v2",
+  "generated_at": "2026-12-28",
+  "node": {
+    "id": "repo-014",
+    "repository": "EkaDo-Ekasit/Mustang-"
+  },
+  "topology": {
+    "mode": "DETERMINISTIC_SIMULATED",
+    "offsets": [
+      1,
+      7,
+      13,
+      29,
+      43,
+      61,
+      79,
+      97
+    ]
+  },
+  "references": [
+    {
+      "repository": "EkaDo-Ekasit/1-umc",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Omnistudio",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Hypervers-LIS",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Vault-",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Peanya.UN.WHO",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Thai",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Ledger",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Netconect",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/-os",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/E.33",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/ekadonis-api",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Cancer",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Glitchterm",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/-.peanya",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Mustang-ex",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Quantum-lege",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    }
+  ],
+  "reference_count": 16,
+  "safety": {
+    "executable": false,
+    "creates_imports": false,
+    "creates_webhooks": false,
+    "creates_workflows": false,
+    "auto_merge": false,
+    "auto_deploy": false
+  }
+}
